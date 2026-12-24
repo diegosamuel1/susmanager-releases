@@ -1,7 +1,7 @@
 {
-  "versao": "0.1.1",
-  "dataLancamento": "2026-12-23",
-  "arquivo": "https://github.com/diegosamuel1/susmanager-releases/releases/download/v0.1.1/SUSDownloadManager-0.1.1.exe",
-  "sha256": "30a7a9bb505133ed9f9bdd0e9d3822aee7fae9c5249a1c37bbb71b030a8e6f2c",
-  "notas": "Versão 0.1.1 do SUS Download Manager."
+  "versao": "0.1.2",
+  "dataLancamento": "2026-12-24",
+  "arquivo": "https://github.com/diegosamuel1/susmanager-releases/releases/download/v0.1.2/SUSDownloadManager-0.1.2.exe",
+  "sha256": "024d59e54b81a707e7bae81fdd4df74f1951c27cab1795faa7bda5427c370a7d",
+  "notas": "Versão 0.1.2 do SUS Download Manager."
 }
